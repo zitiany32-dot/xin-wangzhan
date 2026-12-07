@@ -5,16 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TIANCONG Fasteners — Factory-Direct Hex Bolts, Nuts &amp; Screws | Since 1989</title>
 <meta name="description" content="Handan Tiancong Fastener Manufacturing Co., Ltd. — ISO 9001:2015 certified factory in Yongnian, China. DIN/ISO/ASTM hex bolts, nuts, washers. Send a drawing, get a price in 24 hours.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<script type="importmap">
-{ "imports": {
-  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
-}}
-</script>
 <link rel="canonical" href="https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/">
 <script type="application/ld+json">
 {
@@ -103,164 +93,163 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<div id="preloader">
-  <div class="pre-inner">
-    <div class="pre-logo">TIANCONG</div>
-    <div class="pre-bar"><span id="preFill"></span></div>
-    <div class="pre-pct" id="prePct">00</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top">TIANCONG<span>&reg;</span></a>
+    <div class="header-search">
+      <label class="sr-only" for="productSearch">Search products</label>
+      <input type="search" id="productSearch" placeholder="Search by product or standard — e.g. DIN 933, hex nut, JIS" autocomplete="off">
+    </div>
+    <a class="btn btn-primary header-cta" href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27d%20like%20a%20quote%20for%20fasteners." target="_blank" rel="noopener">Get a Quote</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="categoryNav" aria-label="Menu">&#9776;</button>
   </div>
-</div>
-
-<div class="noise"></div>
-<div class="cursor-dot" id="cursorDot"></div>
-<div class="cursor-ring" id="cursorRing"></div>
-<canvas id="gl"></canvas>
-
-<header id="nav">
-  <a class="brand" href="#top">TIANCONG<span>®</span></a>
-  <nav class="links">
-    <a href="#products">Products</a>
-    <a href="#why">Why Us</a>
-    <a href="#factory">Factory</a>
-    <a href="#projects">Projects</a>
+  <nav class="category-nav" id="categoryNav" aria-label="Product categories">
+    <a href="#cat-bolts">Bolts</a>
+    <a href="#cat-nuts">Nuts</a>
+    <a href="#cat-screws">Screws</a>
+    <a href="#cat-more">Washers</a>
+    <a href="#cat-more">Anchors</a>
+    <a href="#cat-more">Threaded Rods</a>
     <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
   </nav>
-  <a class="cta" href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27d%20like%20a%20quote%20for%20fasteners." target="_blank" rel="noopener">Get a Quote</a>
 </header>
-
-<a class="wa-float" href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27d%20like%20a%20quote%20for%20fasteners." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4c-1-1.6-1.6-3.5-1.6-5.4 0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10-10 10zm5.5-7.5c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.9-1c.3-.3.4-.6.6-.9.2-.3.1-.6 0-.8-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.2 3.4 5.4 4.7 1.9.8 2.7.9 3.6.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
-</a>
 
 <main id="top">
 
-  <!-- HERO : buyer-first -->
+  <!-- HERO -->
   <section class="hero">
-    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="https://assets.mixkit.co/videos/47291/47291-thumb-360-3.jpg">
-      <source src="https://assets.mixkit.co/videos/47291/47291-720.mp4" type="video/mp4">
-    </video>
-    <div class="hero-shade"></div>
-    <div class="hero-inner">
-      <p class="kicker reveal">ISO 9001:2015 CERTIFIED FACTORY — YONGNIAN, CHINA · SINCE 1989</p>
-      <h1 class="mega reveal">TIAN<span>CONG</span></h1>
-      <p class="sub reveal">Factory-direct hex bolts, nuts &amp; screws.<br>Send a drawing — price back in <b>24 hours</b>.</p>
-      <div class="hero-cta reveal">
-        <a class="btn-fire" href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27d%20like%20a%20quote%20for%20fasteners." target="_blank" rel="noopener">Get a Quote on WhatsApp</a>
-        <a class="btn-ghost" href="mailto:jieke@tian-cong.com?subject=Fastener%20inquiry">jieke@tian-cong.com</a>
+    <div class="hero-text">
+      <p class="hero-kicker">ISO 9001:2015 certified factory — Yongnian, China · Since 1989</p>
+      <h1>Factory-direct hex bolts, nuts &amp; screws</h1>
+      <p class="hero-sub">Send a drawing — price back in 24 hours.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27d%20like%20a%20quote%20for%20fasteners." target="_blank" rel="noopener">WhatsApp +86 156 1207 7902</a>
+        <a class="btn btn-outline" href="mailto:jieke@tian-cong.com?subject=Fastener%20inquiry">jieke@tian-cong.com</a>
       </div>
-      <div class="hero-meta reveal">
-        <div><b>30+ yrs</b><span>OEM experience</span></div>
-        <div><b>25+ countries</b><span>Export markets</span></div>
-        <div><b>30,000 t</b><span>Yearly output</span></div>
-      </div>
+      <p class="hero-note">No account. No minimum enquiry. No sales call before you get a number.</p>
     </div>
-    <div class="scroll-hint"><span></span>SCROLL</div>
+    <div class="hero-photo">
+      <img src="img/din933.jpg" alt="DIN 933 fully threaded hex bolt" width="640" height="640">
+    </div>
   </section>
 
-  <div class="marquee"><div class="marquee-track" id="marqueeTrack">
-    <span>DIN 933</span><i>◆</i><span>DIN 931</span><i>◆</i><span>DIN 912</span><i>◆</i><span>DIN 934</span><i>◆</i>
-    <span>ISO 4017</span><i>◆</i><span>ASTM A325</span><i>◆</i><span>GRADE 4.8 – 12.9</span><i>◆</i><span>ZINC · HDG · DACROMET</span><i>◆</i>
-  </div></div>
+  <!-- TRUST STRIP -->
+  <section class="trust" aria-label="Factory facts">
+    <div><strong>ISO 9001:2015</strong><span>Certified</span></div>
+    <div><strong>Since 1989</strong><span>37 years in fasteners</span></div>
+    <div><strong>30,000 t/yr</strong><span>Yearly output, one plant</span></div>
+    <div><strong>25+ countries</strong><span>Export markets</span></div>
+    <div><strong>24 h</strong><span>Quote turnaround</span></div>
+  </section>
 
-  <!-- MAIN PRODUCTS : straight from tiancongfastener.com -->
+  <p class="standards-line">DIN 933 · DIN 931 · DIN 912 · DIN 934 · ISO 4017 · ASTM A325 · Grades 4.8–12.9 · Zinc · HDG · Dacromet · Black</p>
+
+  <!-- PRODUCTS -->
   <section class="products" id="products">
-    <p class="kicker reveal">MAIN PRODUCTS</p>
-    <h2 class="reveal">What buyers order<br><em>most from us.</em></h2>
-    <p class="body reveal">Every item below is in regular production. Tap any product to start an inquiry with its name pre-filled — tell us the size and quantity, price follows in 24 hours.</p>
+    <h2>Products</h2>
+    <p class="section-intro">What buyers order most from us. Every item below is in regular production. Tap any product to start an inquiry with its name pre-filled — tell us the size and quantity, price follows in 24 hours.</p>
+    <p class="no-results" id="noResults" hidden>No products match your search. Try a standard (DIN 933), a type (bolt, nut, screw), or <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%20have%20a%20custom%20fastener%20drawing%20to%20quote." target="_blank" rel="noopener">send us the drawing</a>.</p>
+
+    <h3 class="cat-heading" id="cat-bolts">Bolts</h3>
     <div class="prod-grid">
-      <article class="prod reveal">
-        <div class="prod-img"><img src="img/din933.jpg" alt="DIN 933 fully threaded hex bolt" loading="lazy"></div>
-        <h3>DIN 933 Hex Bolt</h3><p>Fully threaded · Grade 4.8 · Zinc plated · M4–M52</p>
-        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20DIN%20933%20fully%20threaded%20hex%20bolts." target="_blank" rel="noopener">Inquire →</a>
+      <article class="prod-card" data-search="din 933 hex bolt fully threaded grade 4.8 zinc plated m4 m52">
+        <img src="img/din933.jpg" alt="DIN 933 fully threaded hex bolt" loading="lazy" width="640" height="640">
+        <h4>DIN 933 Hex Bolt</h4>
+        <p>Fully threaded · Grade 4.8 · Zinc plated · M4–M52</p>
+        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20DIN%20933%20fully%20threaded%20hex%20bolts." target="_blank" rel="noopener">Inquire &rarr;</a>
       </article>
-      <article class="prod reveal">
-        <div class="prod-img"><img src="img/din931.jpg" alt="DIN 931 half-threaded hex bolt" loading="lazy"></div>
-        <h3>DIN 931 Hex Bolt</h3><p>Half threaded · Grade 8.8 / 10.9 · Zinc / HDG</p>
-        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20DIN%20931%20half-threaded%20hex%20bolts." target="_blank" rel="noopener">Inquire →</a>
+      <article class="prod-card" data-search="din 931 hex bolt half threaded grade 8.8 10.9 zinc hdg">
+        <img src="img/din931.jpg" alt="DIN 931 half-threaded hex bolt" loading="lazy" width="640" height="640">
+        <h4>DIN 931 Hex Bolt</h4>
+        <p>Half threaded · Grade 8.8 / 10.9 · Zinc / HDG</p>
+        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20DIN%20931%20half-threaded%20hex%20bolts." target="_blank" rel="noopener">Inquire &rarr;</a>
       </article>
-      <article class="prod reveal">
-        <div class="prod-img"><img src="img/din912.jpg" alt="DIN 912 socket head cap screw" loading="lazy"></div>
-        <h3>DIN 912 Socket Screw</h3><p>Allen head · Grade 12.9 · Black / zinc</p>
-        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20DIN%20912%20socket%20head%20cap%20screws." target="_blank" rel="noopener">Inquire →</a>
+      <article class="prod-card" data-search="american standard bolt unc unf thread us market">
+        <img src="img/us-bolt.jpg" alt="American standard bolt" loading="lazy" width="640" height="640">
+        <h4>American Standard Bolt</h4>
+        <p>UNC / UNF thread · Made for the US market</p>
+        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20American%20standard%20bolts." target="_blank" rel="noopener">Inquire &rarr;</a>
       </article>
-      <article class="prod reveal">
-        <div class="prod-img"><img src="img/hex-nut.jpg" alt="DIN 934 hex nut" loading="lazy"></div>
-        <h3>DIN 934 Hex Nut</h3><p>Coarse &amp; fine pitch · Grade 4–10 · M1–M160 · White zinc</p>
-        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20DIN%20934%20hex%20nuts." target="_blank" rel="noopener">Inquire →</a>
+      <article class="prod-card" data-search="british tc bolt structural bolting assemblies 1-1/4">
+        <img src="img/tc-bolt.jpg" alt="British standard TC bolt" loading="lazy" width="640" height="640">
+        <h4>British / TC Bolt</h4>
+        <p>1-1/4&Prime; · Structural bolting assemblies</p>
+        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20British%20standard%20TC%20bolts." target="_blank" rel="noopener">Inquire &rarr;</a>
       </article>
-      <article class="prod reveal">
-        <div class="prod-img"><img src="img/us-bolt.jpg" alt="American standard bolt" loading="lazy"></div>
-        <h3>American Standard Bolt</h3><p>UNC / UNF thread · Made for the US market</p>
-        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20American%20standard%20bolts." target="_blank" rel="noopener">Inquire →</a>
+      <article class="prod-card" data-search="australian standard bolt as 1110 1111 structural commercial">
+        <img src="img/au-bolt.jpg" alt="Australian standard bolt" loading="lazy" width="640" height="640">
+        <h4>Australian Standard Bolt</h4>
+        <p>To AS 1110 / 1111 · Structural &amp; commercial</p>
+        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20Australian%20standard%20bolts." target="_blank" rel="noopener">Inquire &rarr;</a>
       </article>
-      <article class="prod reveal">
-        <div class="prod-img"><img src="img/tc-bolt.jpg" alt="British standard TC bolt" loading="lazy"></div>
-        <h3>British / TC Bolt</h3><p>1-1/4″ · Structural bolting assemblies</p>
-        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20British%20standard%20TC%20bolts." target="_blank" rel="noopener">Inquire →</a>
-      </article>
-      <article class="prod reveal">
-        <div class="prod-img"><img src="img/au-bolt.jpg" alt="Australian standard bolt" loading="lazy"></div>
-        <h3>Australian Standard Bolt</h3><p>To AS 1110 / 1111 · Structural &amp; commercial</p>
-        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20Australian%20standard%20bolts." target="_blank" rel="noopener">Inquire →</a>
-      </article>
-      <article class="prod reveal">
-        <div class="prod-img"><img src="img/jp-bolt.jpg" alt="Japanese standard bolt" loading="lazy"></div>
-        <h3>Japanese Standard Bolt</h3><p>To JIS B1180 · Precision thread</p>
-        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20Japanese%20standard%20bolts." target="_blank" rel="noopener">Inquire →</a>
+      <article class="prod-card" data-search="japanese standard bolt jis b1180 precision thread">
+        <img src="img/jp-bolt.jpg" alt="Japanese standard bolt" loading="lazy" width="640" height="640">
+        <h4>Japanese Standard Bolt</h4>
+        <p>To JIS B1180 · Precision thread</p>
+        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20Japanese%20standard%20bolts." target="_blank" rel="noopener">Inquire &rarr;</a>
       </article>
     </div>
-    <p class="prod-note reveal">Need something else — anchors, washers, thread rods, or a part from your own drawing?
-      <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%20have%20a%20custom%20fastener%20drawing%20to%20quote." target="_blank" rel="noopener">Send the drawing →</a></p>
+
+    <h3 class="cat-heading" id="cat-nuts">Nuts</h3>
+    <div class="prod-grid">
+      <article class="prod-card" data-search="din 934 hex nut coarse fine pitch grade 4 10 m1 m160 white zinc">
+        <img src="img/hex-nut.jpg" alt="DIN 934 hex nut" loading="lazy" width="800" height="800">
+        <h4>DIN 934 Hex Nut</h4>
+        <p>Coarse &amp; fine pitch · Grade 4–10 · M1–M160 · White zinc</p>
+        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20DIN%20934%20hex%20nuts." target="_blank" rel="noopener">Inquire &rarr;</a>
+      </article>
+    </div>
+
+    <h3 class="cat-heading" id="cat-screws">Screws</h3>
+    <div class="prod-grid">
+      <article class="prod-card" data-search="din 912 socket screw allen head cap screw grade 12.9 black zinc">
+        <img src="img/din912.jpg" alt="DIN 912 socket head cap screw" loading="lazy" width="600" height="600">
+        <h4>DIN 912 Socket Screw</h4>
+        <p>Allen head · Grade 12.9 · Black / zinc</p>
+        <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27m%20interested%20in%20DIN%20912%20socket%20head%20cap%20screws." target="_blank" rel="noopener">Inquire &rarr;</a>
+      </article>
+    </div>
+
+    <p class="prod-note" id="cat-more">Need something else — anchors, washers, thread rods, or a part from your own drawing?
+      <a href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%20have%20a%20custom%20fastener%20drawing%20to%20quote." target="_blank" rel="noopener">Send the drawing &rarr;</a></p>
   </section>
 
-  <!-- WHY CHOOSE US : the 4 pillars from the official site -->
+  <!-- WHY CHOOSE US -->
   <section class="why" id="why">
-    <p class="kicker reveal">WHY CHOOSE US</p>
-    <h2 class="reveal">Four reasons buyers<br><em>stay with us.</em></h2>
+    <h2>Why choose us</h2>
+    <p class="section-intro">Four reasons buyers stay with us.</p>
     <div class="why-grid">
-      <article class="reveal"><span>01</span><h3>Reliable manufacturer</h3><p>Not a trading company. The plant you would audit is the plant that makes your goods — one site in Yongnian, 30+ years of OEM production.</p></article>
-      <article class="reveal"><span>02</span><h3>Production ability</h3><p>Complete machine lines, advanced testing, experienced engineers. M3–M64, grades 4.8–12.9, zinc / HDG / Dacromet / black — all in-house.</p></article>
-      <article class="reveal"><span>03</span><h3>Export experience</h3><p>25+ countries across Europe, America, South America, Asia, Middle East and Africa. We know the paperwork your forwarder expects.</p></article>
-      <article class="reveal"><span>04</span><h3>After-sales service</h3><p>Mill certificate with every shipment, traceable to the heat number. Quality claim? We answer with test data, not silence.</p></article>
+      <article><span class="why-num">01</span><h3>Reliable manufacturer</h3><p>Not a trading company. The plant you would audit is the plant that makes your goods — one site in Yongnian, 30+ years of OEM production.</p></article>
+      <article><span class="why-num">02</span><h3>Production ability</h3><p>Complete machine lines, advanced testing, experienced engineers. M3–M64, grades 4.8–12.9, zinc / HDG / Dacromet / black — all in-house.</p></article>
+      <article><span class="why-num">03</span><h3>Export experience</h3><p>25+ countries across Europe, America, South America, Asia, Middle East and Africa. We know the paperwork your forwarder expects.</p></article>
+      <article><span class="why-num">04</span><h3>After-sales service</h3><p>Mill certificate with every shipment, traceable to the heat number. Quality claim? We answer with test data, not silence.</p></article>
     </div>
   </section>
 
-  <!-- STATS -->
-  <section class="stats" id="stats">
-    <div class="stat reveal"><b><span class="count" data-to="37">0</span></b><span>Years in fasteners<br>since 1989</span></div>
-    <div class="stat reveal"><b><span class="count" data-to="30000">0</span><em>t</em></b><span>Yearly output<br>from one plant</span></div>
-    <div class="stat reveal"><b><span class="count" data-to="25">0</span><em>+</em></b><span>Export countries<br>and counting</span></div>
-    <div class="stat reveal"><b>24<em>h</em></b><span>Quote turnaround<br>on your inquiry</span></div>
-  </section>
-
-  <!-- FACTORY / PROCESS -->
+  <!-- INSIDE THE PLANT -->
   <section class="process" id="factory">
-    <div class="process-pin">
-      <div class="process-head">
-        <p class="kicker">INSIDE THE PLANT</p>
-        <h2>Six steps,<br><em>none outsourced.</em></h2>
-      </div>
-      <div class="process-track" id="processTrack">
-        <article class="p-card"><span class="p-num">01</span><h3>Raw material</h3><p class="p-sub">Wire rod yard</p><p>SAE 1035–1045 cold-heading wire. Every coil arrives with a mill certificate; the heat number follows it through the plant.</p></article>
-        <article class="p-card"><span class="p-num">02</span><h3>Cold heading</h3><p class="p-sub">12 lines</p><p>Multi-station presses stamp the head at room temperature. M3 to M36 — fast, no metal wasted.</p></article>
-        <article class="p-card"><span class="p-num">03</span><h3>Thread rolling</h3><p class="p-sub">±0.01 mm pitch</p><p>Threads rolled, not cut — squeezed between hardened dies. Stronger thread, cleaner finish.</p></article>
-        <article class="p-card"><span class="p-num">04</span><h3>Heat treatment</h3><p class="p-sub">Quench &amp; temper</p><p>Continuous mesh-belt furnace. This is what turns a 4.8 into a 10.9 — hardness you can measure.</p></article>
-        <article class="p-card"><span class="p-num">05</span><h3>Surface coating</h3><p class="p-sub">Our own lines</p><p>Zinc, hot-dip galvanising, Dacromet, black oxide. Salt spray tested up to 1000 hours in our lab.</p></article>
-        <article class="p-card"><span class="p-num">06</span><h3>Inspection</h3><p class="p-sub">Before the seal</p><p>Tensile, hardness, torque — every batch. SGS or BV welcome at the plant while the container is still open.</p></article>
-      </div>
-      <div class="process-progress"><span id="processFill"></span></div>
-    </div>
+    <h2>Inside the plant</h2>
+    <p class="section-intro">Six steps, none outsourced.</p>
+    <ol class="process-list">
+      <li><h3>Raw material <span>— Wire rod yard</span></h3><p>SAE 1035–1045 cold-heading wire. Every coil arrives with a mill certificate; the heat number follows it through the plant.</p></li>
+      <li><h3>Cold heading <span>— 12 lines</span></h3><p>Multi-station presses stamp the head at room temperature. M3 to M36 — fast, no metal wasted.</p></li>
+      <li><h3>Thread rolling <span>— ±0.01 mm pitch</span></h3><p>Threads rolled, not cut — squeezed between hardened dies. Stronger thread, cleaner finish.</p></li>
+      <li><h3>Heat treatment <span>— Quench &amp; temper</span></h3><p>Continuous mesh-belt furnace. This is what turns a 4.8 into a 10.9 — hardness you can measure.</p></li>
+      <li><h3>Surface coating <span>— Our own lines</span></h3><p>Zinc, hot-dip galvanising, Dacromet, black oxide. Salt spray tested up to 1000 hours in our lab.</p></li>
+      <li><h3>Inspection <span>— Before the seal</span></h3><p>Tensile, hardness, torque — every batch. SGS or BV welcome at the plant while the container is still open.</p></li>
+    </ol>
   </section>
 
   <!-- CAPABILITY -->
   <section class="capability" id="capability">
-    <p class="kicker reveal">CAN / CAN'T</p>
-    <h2 class="reveal">What we can make.<br><em>Stated plainly.</em></h2>
-    <p class="body reveal">Read the limits here, not after sending a drawing. An enquiry we have to decline costs more than one that never arrives.</p>
-    <div class="table-wrap reveal">
+    <h2>What we can make</h2>
+    <p class="section-intro">Stated plainly. Read the limits here, not after sending a drawing. An enquiry we have to decline costs more than one that never arrives.</p>
+    <div class="table-wrap">
       <table>
         <thead><tr><th>Process</th><th>Range</th><th>Standard</th><th>Note</th></tr></thead>
         <tbody>
@@ -275,87 +264,107 @@
     </div>
   </section>
 
-  <!-- PROJECTS -->
+  <!-- TRACK RECORD -->
   <section class="projects" id="projects">
-    <p class="kicker reveal">TRACK RECORD</p>
-    <h2 class="reveal">Where our bolts<br><em>ended up.</em></h2>
-    <div class="proj-grid">
-      <article class="proj reveal"><span>Ethiopia</span><h3>HS1058 Bridge</h3><p>China Railway 21st Bureau</p></article>
-      <article class="proj reveal"><span>South Africa</span><h3>National Railway</h3><p>China Overseas 24th Bureau</p></article>
-      <article class="proj reveal"><span>Vietnam</span><h3>Power Bolt Contract</h3><p>USD 320,000</p></article>
-      <article class="proj reveal"><span>Russia</span><h3>High-Speed Railway, Line 4</h3><p>Construction supply</p></article>
-      <article class="proj reveal"><span>Malaysia</span><h3>Projects #7 – #23</h3><p>China Hengda</p></article>
-      <article class="proj reveal"><span>Singapore</span><h3>Buildings #9 – #21</h3><p>Country Garden</p></article>
-      <article class="proj reveal"><span>Xi'an Metro</span><h3>Line 15</h3><p>Tunnel segment bolts</p></article>
-      <article class="proj reveal"><span>Shenyang Metro</span><h3>Line 6</h3><p>Shield segment bolts</p></article>
-    </div>
+    <h2>Track record</h2>
+    <p class="section-intro">Where our bolts ended up.</p>
+    <ul class="proj-list">
+      <li><strong>Ethiopia — HS1058 Bridge</strong><span>China Railway 21st Bureau</span></li>
+      <li><strong>South Africa — National Railway</strong><span>China Overseas 24th Bureau</span></li>
+      <li><strong>Vietnam — Power Bolt Contract</strong><span>USD 320,000</span></li>
+      <li><strong>Russia — High-Speed Railway, Line 4</strong><span>Construction supply</span></li>
+      <li><strong>Malaysia — Projects #7 – #23</strong><span>China Hengda</span></li>
+      <li><strong>Singapore — Buildings #9 – #21</strong><span>Country Garden</span></li>
+      <li><strong>Xi'an Metro — Line 15</strong><span>Tunnel segment bolts</span></li>
+      <li><strong>Shenyang Metro — Line 6</strong><span>Shield segment bolts</span></li>
+    </ul>
   </section>
 
-  <!-- ORDER STEPS -->
+  <!-- HOW TO ORDER -->
   <section class="steps" id="order">
-    <p class="kicker reveal">HOW TO ORDER</p>
-    <h2 class="reveal">Three steps.<br><em>That's it.</em></h2>
-    <div class="step-grid">
-      <article class="reveal"><span>01 · 2 minutes</span><h3>Send the spec</h3><p>"DIN 933 M12×60, 8.8, zinc, 5,000 pcs" is enough. A drawing or a photo of the part works too. WhatsApp or email — whichever you use.</p></article>
-      <article class="reveal"><span>02 · within 24 hours</span><h3>Get the price</h3><p>Unit price, lead time, packing — each cost shown separately so you can argue with it. Samples free, you only pay the courier.</p></article>
-      <article class="reveal"><span>03 · 15–35 days</span><h3>Container sealed</h3><p>Mill certificate with the heat number. Your inspector — or SGS / BV — checks the goods before the doors close, not after.</p></article>
-    </div>
+    <h2>How to order</h2>
+    <p class="section-intro">Three steps. That&rsquo;s it.</p>
+    <ol class="step-list">
+      <li><span class="step-meta">01 · 2 minutes</span><h3>Send the spec</h3><p>&ldquo;DIN 933 M12&times;60, 8.8, zinc, 5,000 pcs&rdquo; is enough. A drawing or a photo of the part works too. WhatsApp or email — whichever you use.</p></li>
+      <li><span class="step-meta">02 · within 24 hours</span><h3>Get the price</h3><p>Unit price, lead time, packing — each cost shown separately so you can argue with it. Samples free, you only pay the courier.</p></li>
+      <li><span class="step-meta">03 · 15–35 days</span><h3>Container sealed</h3><p>Mill certificate with the heat number. Your inspector — or SGS / BV — checks the goods before the doors close, not after.</p></li>
+    </ol>
   </section>
 
-  <!-- GLOBAL / SHIPPING -->
-  <section class="global" id="global">
-    <p class="kicker reveal">SHIPPING</p>
-    <h2 class="reveal">Made in Handan.<br><em>On a ship within days.</em></h2>
-    <p class="body reveal">400 km by truck to Tianjin or Qingdao port — whichever is less congested that week. EXW, FOB, CIF, DDP: the quote is written for whichever end of the chain you want to control.</p>
-    <div class="ports reveal">
-      <div class="port"><b>TIANJIN</b><span>≈ 400 km from the plant</span></div>
-      <div class="port"><b>QINGDAO</b><span>≈ 400 km from the plant</span></div>
+  <!-- SHIPPING -->
+  <section class="shipping" id="shipping">
+    <h2>Shipping</h2>
+    <p class="section-intro">Made in Handan. On a ship within days.</p>
+    <p>400 km by truck to Tianjin or Qingdao port — whichever is less congested that week. EXW, FOB, CIF, DDP: the quote is written for whichever end of the chain you want to control.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Route</th><th>Transit time</th></tr></thead>
+        <tbody>
+          <tr><td>Busan · Kobe</td><td>4–9 d</td></tr>
+          <tr><td>Singapore · Port Klang</td><td>12–18 d</td></tr>
+          <tr><td>Jebel Ali · Dammam</td><td>18–24 d</td></tr>
+          <tr><td>Los Angeles · Long Beach</td><td>18–26 d</td></tr>
+          <tr><td>Hamburg · Rotterdam</td><td>30–40 d</td></tr>
+          <tr><td>Santos · Buenos Aires</td><td>38–48 d</td></tr>
+        </tbody>
+      </table>
     </div>
-    <div class="sail reveal">
-      <div class="sail-row"><span>Busan · Kobe</span><div class="bar"><i style="--w:18%"></i></div><b>4–9 d</b></div>
-      <div class="sail-row"><span>Singapore · Port Klang</span><div class="bar"><i style="--w:32%"></i></div><b>12–18 d</b></div>
-      <div class="sail-row"><span>Jebel Ali · Dammam</span><div class="bar"><i style="--w:42%"></i></div><b>18–24 d</b></div>
-      <div class="sail-row"><span>Los Angeles · Long Beach</span><div class="bar"><i style="--w:46%"></i></div><b>18–26 d</b></div>
-      <div class="sail-row"><span>Hamburg · Rotterdam</span><div class="bar"><i style="--w:72%"></i></div><b>30–40 d</b></div>
-      <div class="sail-row"><span>Santos · Buenos Aires</span><div class="bar"><i style="--w:88%"></i></div><b>38–48 d</b></div>
-    </div>
+    <p class="ports-note">Tianjin &asymp; 400 km from the plant · Qingdao &asymp; 400 km from the plant</p>
   </section>
 
   <!-- FAQ -->
   <section class="faq" id="faq">
-    <p class="kicker reveal">STRAIGHT ANSWERS</p>
-    <h2 class="reveal">Asked all the time.<br><em>Answered honestly.</em></h2>
+    <h2>Straight answers</h2>
+    <p class="section-intro">Asked all the time. Answered honestly.</p>
     <div class="faq-list">
-      <details class="reveal"><summary>What is the minimum order?</summary><p>One carton for stock items. Made-to-order starts around 500 kg for common sizes — send the size and the quote states the exact MOQ.</p></details>
-      <details class="reveal"><summary>How long does production take?</summary><p>Stock: 7–10 days. Production: 15–35 days depending on quantity and coating. Hot-dip galvanising adds about 5 days. The quote states a firm date, not a range.</p></details>
-      <details class="reveal"><summary>Can I get samples first?</summary><p>Free for standard items — you cover the courier. For a drawing part we make a sample first; order, and the sample cost comes off the invoice.</p></details>
-      <details class="reveal"><summary>What payment terms do you accept?</summary><p>30% deposit, balance against the copy bill of lading for first orders. L/C at sight is fine. Regulars move to open account.</p></details>
-      <details class="reveal"><summary>Do I get test certificates?</summary><p>Every shipment: mill certificate traceable to the heat number. Third-party inspection (SGS, BV, TÜV, or your own man) arranged at our plant before sealing.</p></details>
-      <details class="reveal"><summary>Can you make it from my drawing?</summary><p>Yes. PDF, DWG, DXF, STEP — or send a sample and we will measure it.</p></details>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What is the minimum order?</button>
+        <div class="faq-a"><p>One carton for stock items. Made-to-order starts around 500 kg for common sizes — send the size and the quote states the exact MOQ.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How long does production take?</button>
+        <div class="faq-a"><p>Stock: 7–10 days. Production: 15–35 days depending on quantity and coating. Hot-dip galvanising adds about 5 days. The quote states a firm date, not a range.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can I get samples first?</button>
+        <div class="faq-a"><p>Free for standard items — you cover the courier. For a drawing part we make a sample first; order, and the sample cost comes off the invoice.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What payment terms do you accept?</button>
+        <div class="faq-a"><p>30% deposit, balance against the copy bill of lading for first orders. L/C at sight is fine. Regulars move to open account.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Do I get test certificates?</button>
+        <div class="faq-a"><p>Every shipment: mill certificate traceable to the heat number. Third-party inspection (SGS, BV, T&Uuml;V, or your own man) arranged at our plant before sealing.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can you make it from my drawing?</button>
+        <div class="faq-a"><p>Yes. PDF, DWG, DXF, STEP — or send a sample and we will measure it.</p></div>
+      </div>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="cta-section">
-    <h2 class="reveal">Need a price?<br><em>Send the spec.</em></h2>
-    <p class="reveal">No account. No minimum enquiry. No sales call before you get a number.</p>
-    <div class="cta-row reveal">
-      <a class="btn-fire" href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27d%20like%20a%20quote%20for%20fasteners." target="_blank" rel="noopener">WhatsApp +86 156 1207 7902</a>
-      <a class="btn-ghost" href="mailto:jieke@tian-cong.com?subject=Fastener%20inquiry">jieke@tian-cong.com</a>
+  <section class="cta-section" id="contact">
+    <h2>Need a price? Send the spec.</h2>
+    <p>No account. No minimum enquiry. No sales call before you get a number.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://wa.me/8615612077902?text=Hi%20Tiancong%2C%20I%27d%20like%20a%20quote%20for%20fasteners." target="_blank" rel="noopener">WhatsApp +86 156 1207 7902</a>
+      <a class="btn btn-outline" href="mailto:jieke@tian-cong.com?subject=Fastener%20inquiry">jieke@tian-cong.com</a>
     </div>
   </section>
 
-  <footer>
-    <div class="f-brand">TIANCONG<span>®</span></div>
-    <p>Handan City Tiancong Fastener Manufacturing Co., Ltd.<br>Yongnian District, Handan City, Hebei Province, China</p>
-    <p class="f-small">ISO 9001:2015 · 30,000 T/YR · 25+ COUNTRIES · SINCE 1989</p>
-  </footer>
-
 </main>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
-<script type="module" src="js/main.js"></script>
+<footer>
+  <div class="footer-inner">
+    <div class="f-brand">TIANCONG<span>&reg;</span></div>
+    <p>Handan City Tiancong Fastener Manufacturing Co., Ltd.<br>Yongnian District, Handan City, Hebei Province, China</p>
+    <p>WhatsApp: <a href="https://wa.me/8615612077902" target="_blank" rel="noopener">+86 156 1207 7902</a> · Email: <a href="mailto:jieke@tian-cong.com">jieke@tian-cong.com</a> · <a href="https://www.tiancongfastener.com" target="_blank" rel="noopener">www.tiancongfastener.com</a></p>
+    <p class="f-small">ISO 9001:2015 · 30,000 T/YR · 25+ COUNTRIES · SINCE 1989</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>
