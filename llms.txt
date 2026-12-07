@@ -1,0 +1,36 @@
+# TIANCONG Fasteners
+
+> Handan Tiancong Fastener Manufacturing Co., Ltd. is an ISO 9001:2015 certified fastener factory in Yongnian, Handan, Hebei, China, in business since 1989. Factory-direct hex bolts, nuts, washers, anchors and threaded rods in DIN, ISO, ASTM, GB, JIS and AS standards, grades 4.8-12.9, zinc / hot-dip galvanised / Dacromet / black finishes. Annual output about 30,000 tonnes, exporting to 25+ countries. Send a drawing or specification and get a price within 24 hours. WhatsApp +86 156 1207 7902, email jieke@tian-cong.com.
+
+## Products
+
+- [DIN 933 Hex Bolt - fully threaded, grade 4.8, zinc plated, M4-M52](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+- [DIN 931 Hex Bolt - half threaded, grade 8.8 / 10.9, zinc / HDG](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+- [DIN 912 Socket Screw - Allen head, grade 12.9, black / zinc](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+- [DIN 934 Hex Nut - coarse and fine pitch, grade 4-10, M1-M160, white zinc](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+- [American Standard Bolt - UNC / UNF thread, made for the US market](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+- [British / TC Bolt - 1-1/4 in structural bolting assemblies](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+- [Australian Standard Bolt - to AS 1110 / 1111](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+- [Japanese Standard Bolt - to JIS B1180](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+- [Anchors, washers, threaded rods, and parts made from your drawing](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#products)
+
+## Factory
+
+- [Why choose us - one plant in Yongnian, 30+ years of OEM production, M3-M64, grades 4.8-12.9](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#why)
+- [Inside the plant - raw material, cold heading, thread rolling, heat treatment, coating, inspection](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#factory)
+- [Track record - bridges, railways, metros and power projects in Ethiopia, South Africa, Vietnam, Russia, Malaysia, Singapore and China](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#projects)
+
+## Ordering
+
+- [How to order - send the spec, get the price in 24 hours, production in 15-35 days](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#order)
+- [FAQ - minimum order, lead time, samples, payment terms, test certificates](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/#faq)
+
+## Full documentation
+
+- [llms-full.txt - complete product, process and ordering details in Markdown](https://xin-wangzhan-zitiany32-9291s-projects.vercel.app/llms-full.txt)
+
+## Contact
+
+- WhatsApp: +86 156 1207 7902
+- Email: jieke@tian-cong.com
+- Address: Yongnian District, Handan City, Hebei Province, China
